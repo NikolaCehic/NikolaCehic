@@ -82,40 +82,31 @@ I own products across the full vertical: PostgreSQL isolation boundaries, Go eve
 
 <br />
 
-## Systems Architecture
+## First 30 Days · How I Ramp &amp; Ship
 
 <p align="center">
-  <img src="./assets/architecture-blueprint.png" alt="Production Systems Architecture: Durable Multi-Agent AI Operations and High-Throughput L1 Mainnet Indexing" width="100%" />
+  <img src="./assets/execution-ramp.png" alt="First 30 Days: Days 1-3 Context and Local Stack, Week 1 First Vertical Slice Live, Weeks 2-4 Hardened and Ownable" width="100%" />
 </p>
 
 <br />
 
-## Selected Open-Source &amp; Agent Tooling
+## Open-Source &amp; Agent Tooling
 
-<table>
-  <tr>
-    <td width="33%" valign="top">
-      <h3><a href="https://github.com/NikolaCehic/Specwright">Specwright</a></h3>
-      <p><strong>Strict runtime for governed agent work.</strong></p>
-      <p>TypeScript/Bun runtime making agent runs lifecycle-bound, policy-governed, capability-brokered, evidence-grounded, replayable, and auditable.</p>
-      <p><sub><code>Runtime contracts</code> <code>Tool broker</code> <code>Gates</code> <code>Replay</code></sub></p>
-    </td>
-    <td width="33%" valign="top">
-      <h3><a href="https://github.com/NikolaCehic/Archetype">Archetype</a></h3>
-      <p><strong>Spec-driven frontend agent harness.</strong></p>
-      <p>Turns product specs, screenshots, and repo context into deterministic frontend contract packages that agents implement and verify cleanly.</p>
-      <p><sub><code>Design contracts</code> <code>Test-first</code> <code>Verification</code></sub></p>
-    </td>
-    <td width="33%" valign="top">
-      <h3><a href="https://github.com/NikolaCehic/workflow-supervisor">Workflow Supervisor</a></h3>
-      <p><strong>Portable workflow skills for coding agents.</strong></p>
-      <p>Installable skill pack for Codex, Claude Code, and Markdown-based agents to split fuzzy goals into bounded work units with resumable state.</p>
-      <p><sub><code>Handoffs</code> <code>Acceptance gates</code> <code>Repair loops</code></sub></p>
-    </td>
-  </tr>
-</table>
+<p align="center">
+  <a href="https://github.com/NikolaCehic/Specwright"><img src="./assets/card-specwright.png" alt="Specwright: Strict TypeScript/Bun runtime for governed agent work" width="32%" /></a>&nbsp;
+  <a href="https://github.com/NikolaCehic/Archetype"><img src="./assets/card-archetype.png" alt="Archetype: Spec-driven frontend agent harness" width="32%" /></a>&nbsp;
+  <a href="https://github.com/NikolaCehic/workflow-supervisor"><img src="./assets/card-workflow.png" alt="Workflow Supervisor: Portable workflow skills for coding agents" width="32%" /></a>
+</p>
 
-Also explore: **[Crux Harness](https://github.com/NikolaCehic/crux-harness)** (auditable agent harness with claim graphs &amp; traces) · **[Crux Studio](https://github.com/NikolaCehic/Crux-Studio)** (decision workbench for replaying agent runs) · **[Parallax](https://github.com/NikolaCehic/Parallax)** (deterministic trading-thesis agent) · **[Trade Journal](https://github.com/NikolaCehic/trading_journal)** (multi-exchange deterministic position ledger)
+<p align="center">
+  <sub>
+    More repos:
+    <a href="https://github.com/NikolaCehic/crux-harness"><strong>Crux Harness</strong></a> ·
+    <a href="https://github.com/NikolaCehic/Crux-Studio"><strong>Crux Studio</strong></a> ·
+    <a href="https://github.com/NikolaCehic/Parallax"><strong>Parallax</strong></a> ·
+    <a href="https://github.com/NikolaCehic/trading_journal"><strong>Trade Journal</strong></a>
+  </sub>
+</p>
 
 <br />
 
